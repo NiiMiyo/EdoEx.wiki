@@ -1,6 +1,6 @@
 After you have a working EdoEx installation on your system you will need to do some additional steps for a better experience (If you never dealt with [YAML](https://yaml.org/) or a terminal before, is recommended that you study the basics of both subjects. You will only need the basics in order to use EdoEx).
 
-First, add the folder you installed EdoEx into your PATH. This will enable you to run commands easily.
+First, add the folder you installed EdoEx into your PATH. You can search how to do this according to your system. This will enable you to run commands easily.
 
 Now you can change the `gamedir` property on `edoex.config.yaml` to the folder you have EDOPro installed (for example, `C:/ProjectIgnis`). This can be configured independently for each expansion. This is important for the `edoex sync` command.
 

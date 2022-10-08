@@ -1,16 +1,16 @@
-Depois de ter uma instalação funcional do EdoEx  em seu sistema, você precisará executar algumas etapas adicionais para uma melhor experiência (se você nunca lidou com [YAML](https://yaml.org/) ou um terminal antes, é recomendável que você estude o básico de ambos os assuntos. Você só precisará do básico para usar o EdoEx).
+Depois de ter uma instalaÃ§Ã£o funcional do EdoEx na sua mÃ¡quina, vocÃª precisarÃ¡ executar algumas etapas adicionais para uma melhor experiÃªncia (se vocÃŠ nunca lidou com [YAML](https://yaml.org/) ou um terminal antes, Ã© recomendÃ¡vel que vocÃŠ estude o bÃ¡sico de ambos os assuntos. VocÃª sÃ³ precisarÃ¡ do bÃ¡sico para usar o EdoEx).
 
-Primeiro, adicione a pasta que você instalou EdoEx em seu PATH. Isso permitirá que você execute comandos facilmente.
+Primeiro, adicione a pasta que vocÃª instalou EdoEx em seu PATH. VocÃª pode pesquisar como fazer isso de acordo com seu sistema. Isso permitirÃ¡ que vocÃª execute comandos facilmente.
 
-Agora você pode alterar a propriedade `gamedir` em `edoex.config.yaml` para a pasta que você instalou o EDOPro (por exemplo, `C:/ProjectIgnis`). Isso pode ser configurado independentemente para cada expansão. Isso é importante para o comando `edoex sync`.
+Agora vocÃª pode alterar a propriedade `gamedir` em `edoex.config.yaml` para a pasta que vocÃª instalou o EDOPro (por exemplo, `C:/ProjectIgnis`). Isso pode ser configurado independentemente para cada expansÃ£o. Isso Ã© importante para o comando `edoex sync`.
 
 
 ### Esquemas
 
-A pasta de instalação contém uma subpasta `schemas` com [JSON Schemas](https://json-schema.org) para seus arquivos. Alguns IDEs e editores de texto oferecem suporte a esquemas JSON para arquivos YAML, se esse for o seu caso, é altamente recomendável que você aplique os esquemas em seu editor. Eles o ajudarão a sempre preencher seus arquivos YAML corretamente.
+A pasta de instalaÃ§Ã£o contÃ©m uma subpasta `schemas` com [JSON Schemas](https://json-schema.org) para seus arquivos. Alguns IDEs e editores de texto oferecem suporte a esquemas JSON para arquivos YAML, se esse for o seu caso, Ã© altamente recomendÃ¡vel que vocÃª aplique os esquemas em seu editor. Eles o ajudarÃ£o a sempre preencher seus arquivos YAML corretamente.
 
-- `card_schema.json` deve ser aplicado a qualquer arquivo `.yaml` dentro de um diretório `cards` (`cards/**/*.yaml`).
-- `meta_schema.json` deve ser aplicado a qualquer arquivo `.yaml` dentro de um diretório `meta` (`meta/**/*.yaml`).
+- `card_schema.json` deve ser aplicado a qualquer arquivo `.yaml` dentro de um diretÃ³rio `cards` (`cards/**/*.yaml`).
+- `meta_schema.json` deve ser aplicado a qualquer arquivo `.yaml` dentro de um diretÃ³rio `meta` (`meta/**/*.yaml`).
 - `config_schema.json` deve ser aplicado apenas a `edoex.config.yaml` na raiz do seu projeto.
 
-Feito isso, o EdoEx está em todo o seu potencial e agora você pode começar a [[Construir sua primeira expansão]]!
+Feito isso, o EdoEx estÃ¡ em todo o seu potencial e agora vocÃª pode comeÃ§ar a [[Criar sua primeira expansÃ£o]]!

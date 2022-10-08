@@ -1,7 +1,7 @@
 Bem-vindo ao wiki EdoEx!
 
-**EdoEx** È uma ferramenta [CLI](https://en.wikipedia.org/wiki/Command-line_interface "Command-Line Interface") para ajud·-lo a criar e adicionar cards, arquÈtipos e contadores personalizados em seu [EDOPro ](https://projectignis.github.io/ "O simulador de duelo autom·tico de ponta").
+**EdoEx** √© uma ferramenta [CLI](https://en.wikipedia.org/wiki/Command-line_interface "Command-Line Interface") para ajud√°-lo a criar e adicionar cards, arqu√©tipos e contadores personalizados em seu [EDOPro ](https://projectignis.github.io/ "O simulador de duelo autom√°tico de ponta").
 
-O objetivo do EdoEx È simplificar a criaÁ„o de expans„o para EDOPro usando arquivos YAML para definir as propriedades do card (nome, atk, def, habilidades etc.) com uma ferramenta CLI r·pida e simples de usar.
+O objetivo do EdoEx √© simplificar a cria√ß√£o de expans√µes para EDOPro usando arquivos YAML para definir as propriedades do card (nome, atk, def, habilidades etc.) com uma ferramenta CLI r√°pida e simples de usar.
 
-Se vocÍ quiser usar o EdoEx, comece em [[Como instalar o EdoEx]].
+Se voc√™ quiser usar o EdoEx, comece em [[Como instalar o EdoEx]].

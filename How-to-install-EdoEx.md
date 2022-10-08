@@ -4,7 +4,7 @@ There are two main ways of installing EdoEx
 
 The most common way of installing any program. Head to the [latest release](https://github.com/NiiMiyo/EdoEx/releases/latest) and download the correct version according to your system. After downloading the .zip file and extracting in a folder you have already a working version of EdoEx on your machine.
 
-You can now head to After Installation.
+You can now head to [[After Installation]].
 
 ## 2. Building from source
 
@@ -29,4 +29,4 @@ go build -o bin/ .
 cp -r buildfiles/* bin/
 ```
 
-You can now head to After Installation.
+You can now head to [[After Installation]].

@@ -13,4 +13,4 @@ The installation folder contains a `schemas` subfolder with [JSON Schemas](https
 - `meta_schema.json` should apply to any `.yaml` file inside a `meta` directory (`meta/**/*.yaml`).
 - `config_schema.json` should apply only to `edoex.config.yaml` in the root of your project.
 
-With this done, EdoEx is at its full potential and you can now start [[Building your first expansion]]!
+With this done, EdoEx is at its full potential and you can now start [[Creating your first expansion]]!

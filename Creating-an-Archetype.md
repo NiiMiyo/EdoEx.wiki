@@ -13,7 +13,7 @@ alias: spl
 
 This will create a set (an archetype) with name "Spellinker" with code 291 (hexadecimal 123). The `alias` will be explained later.
 
-And its done! Now you simply need to put our "Spellinker Miner" that it is part of that archetype. On the file you put "Spellinker Miner", add the following:
+And its done! Now you simply need to tell our "Spellinker Miner" that it is part of that archetype. On the file you put "Spellinker Miner", add the following:
 
 ```YAML
 sets:

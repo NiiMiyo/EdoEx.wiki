@@ -5,15 +5,15 @@ Let's start with the required ones.
 Start by putting your card's name. Inside the file, write the name like this:
 
 ```YAML
-name: Vampire Knight
+name: Spellinker Miner
 ```
 
-This sets your card's name to "Vampire Knight" (or whatever you put there). You can do the same thing with the other properties.
+This sets your card's name to "Spellinker Miner" (or whatever you put there). You can do the same thing with the other properties.
 
 ```YAML
-name: Vampire Knight
+name: Spellinker Miner
 id: 12345678
-description: Special Summon 1 "Vampire" monster from your GY to your side of the field. You can only use this effect of "Vampire Knight" once per turn.
+description: Special Summon 1 "Spellinker" monster from your GY to your side of the field. You can only use this effect of "Spellinker Miner" once per turn.
 card_type: monster
 ```
 

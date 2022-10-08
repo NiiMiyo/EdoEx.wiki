@@ -1,6 +1,6 @@
 Welcome to the EdoEx wiki!
 
-*([[Wiki em português||Início]])*
+*([[Wiki em português|Início]])*
 
 **EdoEx** is a [CLI](https://en.wikipedia.org/wiki/Command-line_interface "Command-Line Interface") tool to help you create and add custom cards, archetypes and counters into your [EDOPro](https://projectignis.github.io/ "The bleeding-edge automatic duel simulator").
 

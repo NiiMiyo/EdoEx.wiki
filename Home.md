@@ -4,4 +4,4 @@ Welcome to the EdoEx wiki!
 
 The goal of EdoEx is to simplify expansion creation for EDOPro by using YAML files to set card properties (name, atk, def, abilities etc.) with a fast and simple to use CLI tool.
 
-If you want to use EdoEx, start on How to install EdoEx.
+If you want to use EdoEx, start on [[How to install EdoEx]].

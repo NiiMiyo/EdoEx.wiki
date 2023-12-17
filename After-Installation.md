@@ -5,6 +5,12 @@ First, add the folder you installed EdoEx into your PATH. You can search how to 
 Now you can change the `gamedir` property on `edoex.config.yaml` to the folder you have EDOPro installed (for example, `C:/ProjectIgnis`). This can be configured independently for each expansion. This is important for the `edoex sync` command.
 
 
+An example edoex.config.yaml file, replace gamedir:
+```yaml
+gamedir: $FilePath
+simulator: edopro
+```
+
 ### Schemas
 
 The installation folder contains a `schemas` subfolder with [JSON Schemas](https://json-schema.org) for your files. Some IDEs and Text Editors support JSON Schemas for YAML files, if that is the case for you, is highly recommended that you apply the schemas in your editor. They will help you to always fill your YAML files correctly.
